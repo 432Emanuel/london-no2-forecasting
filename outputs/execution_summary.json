@@ -1,0 +1,157 @@
+{
+  "environment": {
+    "python_version": "3.11.11",
+    "pandas": "3.0.1",
+    "numpy": "2.4.2",
+    "matplotlib": "3.10.8",
+    "statsmodels": "0.14.6",
+    "scikit_learn": "1.8.0",
+    "prophet": "1.3.0",
+    "nbconvert": "7.17.0",
+    "nbclient": "0.10.4",
+    "environment_name": "ml-env",
+    "packages_installed": []
+  },
+  "preprocessing": {
+    "raw_rows": 600685,
+    "columns": 14,
+    "unique_sites": 5,
+    "valid_non_missing_no2_rows": 573715,
+    "monthly_observations": 168,
+    "train_observations": 156,
+    "test_observations": 12,
+    "monthly_range": [
+      "2010-01-01",
+      "2023-12-01"
+    ],
+    "train_range": [
+      "2010-01-01",
+      "2022-12-01"
+    ],
+    "test_range": [
+      "2023-01-01",
+      "2023-12-01"
+    ],
+    "sites": [
+      "Camden - Bloomsbury",
+      "Ealing - Hanger Lane Gyratory",
+      "Kensington and Chelsea - North Ken",
+      "Richmond Upon Thames - Barnes Wetlands",
+      "Westminster - Marylebone Road"
+    ]
+  },
+  "sarima": {
+    "arima_style": {
+      "warnings": [],
+      "converged": true,
+      "iterations": 12,
+      "aic": 962.488847743715,
+      "forecast_length": 12,
+      "runtime_seconds": 0.014,
+      "metrics": {
+        "model": "ARIMA-style SARIMAX",
+        "MAE": 8.720059655641702,
+        "RMSE": 10.419942234187078,
+        "MAPE_%": 34.64324513242903,
+        "R2": -2.0528403770376986
+      }
+    },
+    "seasonal_sarima": {
+      "warnings": [],
+      "converged": true,
+      "iterations": 14,
+      "aic": 779.3248313494144,
+      "forecast_length": 12,
+      "runtime_seconds": 0.176,
+      "metrics": {
+        "model": "Seasonal SARIMA via SARIMAX",
+        "MAE": 3.560903650082784,
+        "RMSE": 3.9501334592130415,
+        "MAPE_%": 12.129501811784404,
+        "R2": 0.5612703231070325
+      },
+      "residual_summary": {
+        "mean": 1.4889537079020598,
+        "std": 3.821456819018217,
+        "min": -5.037423751113941,
+        "max": 6.85888220563319
+      }
+    }
+  },
+  "prophet": {
+    "default": {
+      "warnings": [],
+      "stdout": [],
+      "stderr": [
+        "cmdstanpy INFO messages were observed during the validated run."
+      ],
+      "forecast_length": 12,
+      "runtime_seconds": 0.449,
+      "metrics": {
+        "model": "Default Prophet",
+        "MAE": 5.185570780172358,
+        "RMSE": 5.943036111462204,
+        "MAPE_%": 17.053768989822295,
+        "R2": 0.006906332290891437
+      }
+    },
+    "tuned": {
+      "warnings": [],
+      "stdout": [],
+      "stderr": [],
+      "forecast_length": 12,
+      "runtime_seconds": 0.041,
+      "metrics": {
+        "model": "Tuned Prophet",
+        "MAE": 4.618134389561871,
+        "RMSE": 5.068526283754207,
+        "MAPE_%": 15.513389305487449,
+        "R2": 0.27766795786192044
+      }
+    }
+  },
+  "all_metrics": [
+    {
+      "model": "Last-value naive",
+      "MAE": 8.774202612179836,
+      "RMSE": 10.481960433388066,
+      "MAPE_%": 34.85509045819118,
+      "R2": -2.0892887752358753
+    },
+    {
+      "model": "Seasonal naive",
+      "MAE": 5.586824635859066,
+      "RMSE": 6.50891489249608,
+      "MAPE_%": 19.50140610813401,
+      "R2": -0.19121639005978386
+    },
+    {
+      "model": "ARIMA-style SARIMAX",
+      "MAE": 8.720059655641702,
+      "RMSE": 10.419942234187078,
+      "MAPE_%": 34.64324513242903,
+      "R2": -2.0528403770376986
+    },
+    {
+      "model": "Seasonal SARIMA via SARIMAX",
+      "MAE": 3.560903650082784,
+      "RMSE": 3.9501334592130415,
+      "MAPE_%": 12.129501811784404,
+      "R2": 0.5612703231070325
+    },
+    {
+      "model": "Default Prophet",
+      "MAE": 5.185570780172358,
+      "RMSE": 5.943036111462204,
+      "MAPE_%": 17.053768989822295,
+      "R2": 0.006906332290891437
+    },
+    {
+      "model": "Tuned Prophet",
+      "MAE": 4.618134389561871,
+      "RMSE": 5.068526283754207,
+      "MAPE_%": 15.513389305487449,
+      "R2": 0.27766795786192044
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+MIT License
+
+Copyright (c) 2026 Philipp-Emanuel Schetzior
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+Licence Scope
+
+This MIT License applies only to:
+
+* original project code in src/
+* original project documentation (README.md, LICENSE, LICENSE_NOTICE.md, reports/, PUBLICATION_CLEANUP_REPORT.md)
+* generated figures and aggregate metric tables in outputs/
+
+This license does NOT apply to:
+
+* London Air Quality Network source data (likely under Open Government Licence)
+* the excluded local CSV file
+* third-party teaching materials
+* external APIs or their data
+* third-party libraries (each covered by their own licences)
